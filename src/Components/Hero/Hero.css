@@ -1,0 +1,75 @@
+.hero {
+  height: 100vh;
+  background: linear-gradient(180deg, #fdeaff, #e1ffea22 60%);
+  display: flex;
+  padding: 0 10%;
+}
+
+.hero-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  line-height: 1.1;
+}
+
+.hero-left h2 {
+  color: black; /* Purple title: NEW ARRIVALS ONLY */
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.hero-heading {
+  font-size: 80px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: #000000; /* Black heading text */
+}
+
+.hero-heading div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-heading img {
+  width: 80px;
+  margin-top: -10px;
+}
+
+.hero-latest-button {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: fit-content;
+  background: #ff4141; /* Red button */
+  color: white;
+  padding: 15px 25px;
+  border-radius: 75px;
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-latest-button:hover {
+  background: #e93333;
+}
+
+.hero-latest-button img {
+  width: 20px;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-right img {
+  width: 100%;
+  max-width: 500px;
+}

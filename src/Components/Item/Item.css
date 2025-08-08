@@ -1,0 +1,50 @@
+.item {
+    width: 350px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    transition: transform 0.6s ease;
+    cursor: pointer; /* pointer on hover to show clickable */
+}
+
+.item:hover {
+    transform: scale(1.05);
+}
+
+.item p {
+    margin: 6px 0px;
+    font-weight: 600;
+    color: #333;
+}
+
+.item-prices {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.item-price-new {
+    color: #374151;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.item-price-old {
+    color: #8c8c8c;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: line-through;
+}
+
+/* Add image styling for consistent size */
+.product-image {
+    width: 100%;         /* fill container width */
+    max-width: 450px;    /* max width same as .item width */
+    height: 500px;       /* fixed height for uniformity */
+    object-fit: cover;   /* maintain aspect ratio, crop if needed */
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.product-image:hover {
+    transform: scale(1.05);
+}
